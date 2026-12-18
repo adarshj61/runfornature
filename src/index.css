@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-charcoal: #202020;
+    --color-green: #90ee90;
+    --color-orange: #d94e32;
+    --color-offwhite: #fafaf8;
+    --color-lightgrey: #f0f0f0;
+    --color-muted: #707070;
+  }
+
+  html {
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    background-color: #fafaf8;
+    color: #202020;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Barlow Condensed', system-ui, sans-serif;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #d94e32;
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', system-ui, sans-serif;
+}
+
+.hero-title {
+  font-size: clamp(2.25rem, 6.2vw, 5.5rem);
+  line-height: 0.94;
+  letter-spacing: -0.01em;
+}
+
+.section-heading {
+  font-size: clamp(1.95rem, 4.2vw, 3.6rem);
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.distance-display {
+  font-size: clamp(3rem, 6vw, 5.25rem);
+  line-height: 0.9;
+}
+
+.footer-wordmark {
+  font-size: clamp(2.35rem, 10.5vw, 10.5rem);
+  line-height: 0.88;
+  letter-spacing: -0.02em;
+  background: linear-gradient(180deg, #90ee90 15%, rgba(144, 238, 144, 0.08) 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes kenBurnsZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.07);
+  }
+}
+
+.hero-zoom-active {
+  animation: kenBurnsZoom 6.5s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-zoom-active {
+    animation: none !important;
+    transform: scale(1) !important;
+  }
+}
